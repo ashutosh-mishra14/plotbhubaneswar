@@ -1,0 +1,1961 @@
+/* =========================================
+   ABOUT BANNER
+========================================= */
+/* =====================================================
+   ABOUT HERO SECTION
+   Plot Bhubaneswar
+===================================================== */
+
+.about-hero {
+    position: relative;
+
+    width: 100%;
+    min-height: 620px;
+
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.78) 0%,
+            rgba(0, 0, 0, 0.58) 45%,
+            rgba(0, 0, 0, 0.20) 100%
+        ),
+        url("../images/about-hero.jpg");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   HERO CONTENT
+===================================================== */
+
+.about-hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 100px 40px;
+
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   SMALL LABEL
+===================================================== */
+
+.hero-label {
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    color: #ffc400;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    position: relative;
+
+    padding-left: 55px;
+}
+
+
+/* Yellow line before label */
+
+.hero-label::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+
+    width: 40px;
+    height: 3px;
+
+    background: #ffc400;
+
+    transform: translateY(-50%);
+
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+   MAIN HEADING
+===================================================== */
+
+.about-hero h1 {
+    max-width: 750px;
+
+    margin: 0 0 25px;
+
+    color: #ffffff;
+
+    font-size: clamp(48px, 6vw, 78px);
+
+    font-weight: 800;
+
+    line-height: 1.08;
+
+    letter-spacing: -1.5px;
+}
+
+
+/* Highlighted heading */
+
+.about-hero h1 span {
+    display: block;
+
+    color: #ffc400;
+}
+
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.about-hero p {
+    max-width: 650px;
+
+    margin: 0 0 35px;
+
+    color: rgba(255, 255, 255, 0.88);
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   HERO BUTTON
+===================================================== */
+
+.about-hero-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 15px 27px;
+
+    background: #0a8f2c;
+
+    color: #ffffff;
+
+    border: 2px solid #0a8f2c;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Button hover */
+
+.about-hero-btn:hover {
+    background: #ffc400;
+
+    border-color: #ffc400;
+
+    color: #111111;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Arrow */
+
+.about-hero-btn i {
+    transition: transform 0.3s ease;
+}
+
+.about-hero-btn:hover i {
+    transform: translateX(5px);
+}
+
+
+/* =====================================================
+   BOTTOM GRADIENT
+===================================================== */
+
+.about-hero::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 120px;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.35),
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .about-hero {
+        min-height: 560px;
+
+        background-position: center;
+    }
+
+    .about-hero-content {
+        padding: 90px 30px;
+    }
+
+    .about-hero h1 {
+        font-size: 55px;
+    }
+
+    .about-hero p {
+        max-width: 600px;
+
+        font-size: 17px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        min-height: 650px;
+
+        align-items: center;
+
+        background-position: 60% center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(0, 0, 0, 0.82),
+                rgba(0, 0, 0, 0.48)
+            ),
+            url("../images/about-hero.jpg");
+    }
+
+    .about-hero-content {
+        padding: 80px 22px;
+    }
+
+    .hero-label {
+        margin-bottom: 15px;
+
+        font-size: 11px;
+
+        letter-spacing: 1.5px;
+
+        padding-left: 45px;
+    }
+
+    .hero-label::before {
+        width: 32px;
+        height: 2px;
+    }
+
+    .about-hero h1 {
+        margin-bottom: 20px;
+
+        font-size: 42px;
+
+        line-height: 1.12;
+
+        letter-spacing: -0.8px;
+    }
+
+    .about-hero p {
+        margin-bottom: 28px;
+
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+    .about-hero-btn {
+        width: 100%;
+
+        max-width: 260px;
+
+        padding: 14px 20px;
+
+        font-size: 14px;
+    }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+    .about-hero {
+        min-height: 600px;
+    }
+
+    .about-hero-content {
+        padding: 70px 18px;
+    }
+
+    .about-hero h1 {
+        font-size: 36px;
+    }
+
+    .about-hero p {
+        font-size: 14px;
+    }
+}
+/* =========================================
+   COMPANY SECTION
+========================================= */
+
+.about-company {
+    max-width: 1200px;
+    margin: 80px auto;
+
+    padding: 0 30px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,0.15);
+}
+
+.about-content span {
+    display: inline-block;
+
+    color: #168b32;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+.about-content h2 {
+    color: #173d1c;
+
+    font-size: 40px;
+
+    line-height: 1.2;
+
+    margin: 10px 0 20px;
+}
+
+.about-content p {
+    color: #555;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   EXPLORE PROJECTS BUTTON
+========================================= */
+/* Explore Projects Button */
+
+.about-content a.book-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    background: #168b32 !important;
+    color: #ffffff !important;
+
+    padding: 14px 30px !important;
+
+    min-width: 170px;
+
+    border-radius: 8px !important;
+
+    text-decoration: none !important;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    border: none;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(22, 139, 50, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+.about-content a.book-btn:hover {
+    background: #0e7028 !important;
+
+    color: #ffffff !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 25px rgba(22, 139, 50, 0.35);
+}
+
+.about-content a.book-btn:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   MISSION / VISION
+========================================= */
+/* =========================================================
+   PREMIUM PURPOSE SECTION
+========================================================= */
+
+.purpose-section {
+    position: relative;
+
+    width: 100%;
+
+    padding: 110px 6%;
+
+    background: #102d19;
+
+    color: #ffffff;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* Background decorative shape */
+
+.purpose-section::before {
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    right: -220px;
+    top: -250px;
+
+    border: 1px solid rgba(255,255,255,0.06);
+
+    border-radius: 50%;
+}
+
+
+.purpose-section::after {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    left: -180px;
+    bottom: -220px;
+
+    border: 1px solid rgba(255,196,0,0.08);
+
+    border-radius: 50%;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.purpose-container {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 0.85fr 1.15fr;
+
+    gap: 100px;
+
+    align-items: center;
+}
+
+
+/* =========================================================
+   LEFT INTRO
+========================================================= */
+
+.purpose-intro {
+    max-width: 430px;
+}
+
+
+.purpose-label {
+    display: inline-block;
+
+    margin-bottom: 22px;
+
+    color: #ffc400;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+
+.purpose-label::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 35px;
+    height: 2px;
+
+    margin-right: 12px;
+
+    vertical-align: middle;
+
+    background: #ffc400;
+}
+
+
+/* Main heading */
+
+.purpose-intro h2 {
+    margin: 0 0 25px;
+
+    color: #ffffff;
+
+    font-size: clamp(40px, 4.5vw, 62px);
+
+    font-weight: 800;
+
+    line-height: 1.08;
+
+    letter-spacing: -1.5px;
+}
+
+
+/* Yellow heading */
+
+.purpose-intro h2 span {
+    display: block;
+
+    color: #ffc400;
+}
+
+
+/* Description */
+
+.purpose-intro > p {
+    margin: 0;
+
+    color: rgba(255,255,255,0.68);
+
+    font-size: 16px;
+
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   RIGHT CONTENT
+========================================================= */
+
+.purpose-content {
+    position: relative;
+}
+
+
+/* =========================================================
+   PURPOSE ITEM
+========================================================= */
+
+.purpose-item {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns: 55px 70px 1fr;
+
+    gap: 22px;
+
+    align-items: start;
+}
+
+
+/* Number */
+
+.purpose-number {
+    padding-top: 5px;
+
+    color: rgba(255,196,0,0.65);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.purpose-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    color: #ffc400;
+
+    font-size: 25px;
+
+    transition: all 0.35s ease;
+}
+
+
+.purpose-item:hover .purpose-icon {
+    background: #ffc400;
+
+    color: #102d19;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 25px rgba(255,196,0,0.20);
+}
+
+
+/* =========================================================
+   TEXT
+========================================================= */
+
+.purpose-text span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: rgba(255,255,255,0.45);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+.purpose-text h3 {
+    margin: 0 0 12px;
+
+    color: #ffffff;
+
+    font-size: 27px;
+
+    font-weight: 800;
+}
+
+
+.purpose-text p {
+    max-width: 520px;
+
+    margin: 0;
+
+    color: rgba(255,255,255,0.65);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.purpose-divider {
+    width: calc(100% - 147px);
+
+    height: 1px;
+
+    margin: 42px 0 42px 147px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.12),
+            transparent
+        );
+}
+
+
+/* =========================================================
+   HOVER EFFECT
+========================================================= */
+
+.purpose-item {
+    transition: transform 0.35s ease;
+}
+
+.purpose-item:hover {
+    transform: translateX(7px);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .purpose-section {
+        padding: 90px 5%;
+    }
+
+    .purpose-container {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+    }
+
+    .purpose-intro {
+        max-width: 700px;
+    }
+
+    .purpose-intro h2 {
+        font-size: 48px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .purpose-section {
+        padding: 70px 22px;
+    }
+
+    .purpose-container {
+        gap: 45px;
+    }
+
+    .purpose-label {
+        font-size: 10px;
+
+        letter-spacing: 2px;
+    }
+
+    .purpose-intro h2 {
+        font-size: 38px;
+
+        line-height: 1.12;
+
+        letter-spacing: -0.8px;
+    }
+
+    .purpose-intro > p {
+        font-size: 14px;
+
+        line-height: 1.75;
+    }
+
+
+    /* Stack content */
+
+    .purpose-item {
+        grid-template-columns: 42px 58px 1fr;
+
+        gap: 14px;
+    }
+
+
+    .purpose-number {
+        font-size: 11px;
+    }
+
+
+    .purpose-icon {
+        width: 55px;
+        height: 55px;
+
+        border-radius: 12px;
+
+        font-size: 21px;
+    }
+
+
+    .purpose-text span {
+        font-size: 8px;
+
+        letter-spacing: 1.4px;
+    }
+
+
+    .purpose-text h3 {
+        font-size: 22px;
+
+        margin-bottom: 9px;
+    }
+
+
+    .purpose-text p {
+        font-size: 13px;
+
+        line-height: 1.7;
+    }
+
+
+    .purpose-divider {
+        width: calc(100% - 114px);
+
+        margin: 30px 0 30px 114px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .purpose-section {
+        padding: 60px 17px;
+    }
+
+    .purpose-intro h2 {
+        font-size: 34px;
+    }
+
+    .purpose-item {
+        grid-template-columns: 35px 50px 1fr;
+
+        gap: 10px;
+    }
+
+    .purpose-icon {
+        width: 48px;
+        height: 48px;
+
+        font-size: 19px;
+    }
+
+    .purpose-divider {
+        width: calc(100% - 95px);
+
+        margin-left: 95px;
+    }
+
+}
+/* =========================================
+   WHY CHOOSE US
+========================================= */
+/* =========================================================
+   WHY CHOOSE US SECTION
+========================================================= */
+
+.why-us {
+    position: relative;
+    width: 100%;
+    padding: 100px 20px;
+    background: #f7f9fc;
+    overflow: hidden;
+}
+
+/* Decorative background circles */
+
+.why-us::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: rgba(20, 94, 52, 0.05);
+    top: -180px;
+    left: -180px;
+}
+
+.why-us::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(20, 94, 52, 0.04);
+    right: -150px;
+    bottom: -150px;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.why-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading span {
+    display: inline-block;
+    margin-bottom: 12px;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+
+    color: #16834d;
+}
+
+.section-heading h2 {
+    margin: 0;
+
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    font-weight: 800;
+
+    color: #17221b;
+}
+
+.section-heading h2 strong {
+    color: #16834d;
+}
+
+.section-heading p {
+    max-width: 620px;
+    margin: 18px auto 0;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: #68736d;
+}
+
+
+/* =========================================================
+   WHY GRID
+========================================================= */
+
+.why-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =========================================================
+   WHY CARD
+========================================================= */
+
+.why-card {
+    position: relative;
+
+    padding: 35px 28px;
+
+    background: #ffffff;
+
+    border: 1px solid #e7ece9;
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.05);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+
+    overflow: hidden;
+}
+
+
+/* Top animated line */
+
+.why-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: #16834d;
+
+    transition: width 0.4s ease;
+}
+
+
+/* Card hover */
+
+.why-card:hover {
+    transform: translateY(-10px);
+
+    border-color: rgba(22, 131, 77, 0.25);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.10);
+}
+
+.why-card:hover::before {
+    width: 100%;
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.why-icon {
+    width: 72px;
+    height: 72px;
+
+    margin: 0 auto 23px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: #eaf7f0;
+
+    color: #16834d;
+
+    font-size: 28px;
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease;
+}
+
+.why-card:hover .why-icon {
+    transform: scale(1.08) rotate(3deg);
+
+    background: #16834d;
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.why-card h3 {
+    margin: 0 0 13px;
+
+    font-size: 20px;
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    color: #17221b;
+}
+
+.why-card p {
+    margin: 0;
+
+    font-size: 14.5px;
+    line-height: 1.75;
+
+    color: #6b756f;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    .why-us {
+        padding: 80px 20px;
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+
+    .why-card {
+        padding: 32px 25px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .why-us {
+        padding: 70px 16px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .section-heading span {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .why-card {
+        padding: 30px 22px;
+        border-radius: 16px;
+    }
+
+    .why-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 25px;
+        border-radius: 16px;
+    }
+
+    .why-card h3 {
+        font-size: 19px;
+    }
+
+    .why-card p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .why-us {
+        padding: 60px 14px;
+    }
+
+    .why-card {
+        padding: 27px 18px;
+    }
+
+}
+/* =========================================================
+   ABOUT STATS SECTION
+========================================================= */
+
+.about-stats {
+    position: relative;
+    width: 100%;
+    padding: 75px 20px;
+
+    background: #16834d;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   DECORATIVE BACKGROUND
+========================================================= */
+
+.about-stats::before {
+    content: "";
+
+    position: absolute;
+
+    width: 420px;
+    height: 420px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+
+    top: -220px;
+    left: -120px;
+}
+
+.about-stats::after {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+
+    right: -150px;
+    bottom: -200px;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.stats-container {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =========================================================
+   STAT BOX
+========================================================= */
+
+.stat-box {
+    position: relative;
+
+    min-height: 175px;
+
+    padding: 30px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.20);
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(8px);
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   TOP HIGHLIGHT
+========================================================= */
+
+.stat-box::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: #ffffff;
+
+    transition: width 0.4s ease;
+}
+
+.stat-box:hover::before {
+    width: 100%;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.stat-box:hover {
+    transform: translateY(-8px);
+
+    background: rgba(255, 255, 255, 0.17);
+
+    border-color: rgba(255, 255, 255, 0.35);
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.stat-icon {
+    flex-shrink: 0;
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    color: #ffffff;
+
+    font-size: 25px;
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease;
+}
+
+.stat-box:hover .stat-icon {
+    transform: scale(1.1) rotate(4deg);
+
+    background: #ffffff;
+
+    color: #16834d;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.stat-content {
+    text-align: left;
+}
+
+.stat-content h2 {
+    margin: 0;
+
+    font-size: 38px;
+
+    line-height: 1;
+
+    font-weight: 800;
+
+    color: #ffffff;
+
+    letter-spacing: -1px;
+}
+
+.stat-content h2 span {
+    font-size: 28px;
+
+    font-weight: 700;
+}
+
+.stat-content p {
+    margin: 9px 0 0;
+
+    font-size: 14px;
+
+    line-height: 1.4;
+
+    font-weight: 500;
+
+    color: rgba(255, 255, 255, 0.85);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    .about-stats {
+        padding: 65px 20px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+    }
+
+    .stat-box {
+        min-height: 155px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .about-stats {
+        padding: 55px 16px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    .stat-box {
+        min-height: 125px;
+
+        padding: 25px 22px;
+
+        justify-content: flex-start;
+
+        border-radius: 16px;
+    }
+
+    .stat-icon {
+        width: 58px;
+        height: 58px;
+
+        font-size: 22px;
+
+        border-radius: 14px;
+    }
+
+    .stat-content h2 {
+        font-size: 32px;
+    }
+
+    .stat-content h2 span {
+        font-size: 24px;
+    }
+
+    .stat-content p {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .about-stats {
+        padding: 50px 14px;
+    }
+
+    .stat-box {
+        padding: 22px 18px;
+    }
+
+    .stat-icon {
+        width: 52px;
+        height: 52px;
+
+        font-size: 20px;
+    }
+
+    .stat-content h2 {
+        font-size: 29px;
+    }
+
+}
+
+/* =========================================
+   ABOUT CTA
+========================================= */
+/* =========================================================
+   ABOUT CTA SECTION
+========================================================= */
+
+.about-cta {
+    position: relative;
+
+    width: 100%;
+
+    padding: 100px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0d4d2e 0%,
+            #16834d 50%,
+            #0b5c35 100%
+        );
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   DECORATIVE CIRCLES
+========================================================= */
+
+.cta-decoration {
+    position: absolute;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    pointer-events: none;
+}
+
+
+/* Large circle */
+
+.cta-decoration-one {
+    width: 520px;
+    height: 520px;
+
+    top: -310px;
+    right: -120px;
+}
+
+
+/* Small circle */
+
+.cta-decoration-two {
+    width: 330px;
+    height: 330px;
+
+    bottom: -220px;
+    left: -100px;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.cta-container {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 1050px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.cta-content {
+    max-width: 800px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.cta-label {
+    display: inline-block;
+
+    margin-bottom: 16px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    color: rgba(255, 255, 255, 0.85);
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.cta-content h2 {
+    margin: 0;
+
+    font-size: clamp(34px, 5vw, 52px);
+
+    line-height: 1.15;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+
+    color: #ffffff;
+}
+
+.cta-content h2 strong {
+    color: #d9f5e5;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.cta-content p {
+    max-width: 650px;
+
+    margin: 20px auto 0;
+
+    font-size: 16px;
+
+    line-height: 1.75;
+
+    color: rgba(255, 255, 255, 0.82);
+}
+
+
+/* =========================================================
+   BUTTON CONTAINER
+========================================================= */
+
+.cta-buttons {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 35px;
+}
+
+
+/* =========================================================
+   COMMON BUTTON
+========================================================= */
+
+.cta-buttons a {
+    min-height: 54px;
+
+    padding: 0 26px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.cta-primary {
+    background: #ffffff;
+
+    color: #16834d;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.cta-primary i {
+    font-size: 13px;
+
+    transition: transform 0.3s ease;
+}
+
+.cta-primary:hover {
+    transform: translateY(-4px);
+
+    background: #f4fff8;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.20);
+}
+
+.cta-primary:hover i {
+    transform: translateX(5px);
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.cta-secondary {
+    background: transparent;
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.cta-secondary:hover {
+    transform: translateY(-4px);
+
+    background: #ffffff;
+
+    color: #16834d;
+
+    border-color: #ffffff;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================================
+   BUTTON ICON
+========================================================= */
+
+.cta-secondary i {
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .about-cta {
+        padding: 80px 20px;
+    }
+
+    .cta-content h2 {
+        font-size: 38px;
+    }
+
+    .cta-content p {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .about-cta {
+        padding: 70px 16px;
+    }
+
+    .cta-label {
+        font-size: 10px;
+
+        letter-spacing: 2px;
+
+        margin-bottom: 13px;
+    }
+
+    .cta-content h2 {
+        font-size: 31px;
+
+        line-height: 1.2;
+    }
+
+    .cta-content p {
+        margin-top: 16px;
+
+        font-size: 14px;
+
+        line-height: 1.7;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+
+        width: 100%;
+
+        gap: 12px;
+
+        margin-top: 28px;
+    }
+
+    .cta-buttons a {
+        width: 100%;
+
+        max-width: 280px;
+
+        min-height: 52px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .about-cta {
+        padding: 60px 14px;
+    }
+
+    .cta-content h2 {
+        font-size: 28px;
+    }
+
+    .cta-content p {
+        font-size: 13.5px;
+    }
+
+    .cta-buttons a {
+        max-width: 260px;
+    }
+
+}
